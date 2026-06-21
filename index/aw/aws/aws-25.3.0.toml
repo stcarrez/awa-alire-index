@@ -66,6 +66,6 @@ openssl = ">=1.1.0"
 disabled = true
 
 [origin]
-commit = "5d2b02f224fd0a02518ce9a92640f8ba4f050b37"
+commit = "a286c23932b612a6270077a6cdf30785f74907a4"
 url = "git+https://github.com/stcarrez/aws.git"
 
