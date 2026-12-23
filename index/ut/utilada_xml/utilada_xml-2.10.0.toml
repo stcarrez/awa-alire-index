@@ -36,7 +36,7 @@ disabled = true
 
 
 [origin]
-commit = "032a0c2f63ddd9cba8f49756a7018a00a32f919e"
+commit = "92037b4b72381d862d40fac624df92e91aa7ccbd"
 subdir = "./xml/"
 url = "git+https://gitlab.com/stcarrez/ada-util.git"
 
