@@ -41,7 +41,7 @@ disabled = true
 
 
 [origin]
-commit = "92037b4b72381d862d40fac624df92e91aa7ccbd"
+commit = "41e0c7f217ea5d77279dbb0724f8dc504b35bc5b"
 subdir = "./aws/"
 url = "git+https://gitlab.com/stcarrez/ada-util.git"
 
