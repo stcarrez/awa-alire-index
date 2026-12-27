@@ -25,7 +25,7 @@ This library provides a serialization framework on top of XML/Ada for Ada Utilit
 
 [[depends-on]]
 utilada = "^2.10.0"
-xmlada = "^24.0|^25.0|^26.0"
+xmlada = "^24.0|^25.0|^26.0|^27.0"
 
 [gpr-externals]
 UTIL_BUILD = ["distrib", "debug", "optimize", "profile", "coverage"]
@@ -36,7 +36,7 @@ disabled = true
 
 
 [origin]
-commit = "41e0c7f217ea5d77279dbb0724f8dc504b35bc5b"
+commit = "6021786afa9a50f6c92389d65781462e0b1def77"
 subdir = "./xml/"
-url = "git+https://gitlab.com/stcarrez/ada-util.git"
+url = "git+https://github.com/stcarrez/ada-util.git"
 

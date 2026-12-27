@@ -79,6 +79,6 @@ disabled = true
 DYNAMO_BUNDLE_PATH.prepend = "${CRATE_ROOT}/bundles"
 
 [origin]
-commit = "41e0c7f217ea5d77279dbb0724f8dc504b35bc5b"
-url = "git+https://gitlab.com/stcarrez/ada-util.git"
+commit = "6021786afa9a50f6c92389d65781462e0b1def77"
+url = "git+https://github.com/stcarrez/ada-util.git"
 
