@@ -36,7 +36,7 @@ disabled = true
 
 
 [origin]
-commit = "6021786afa9a50f6c92389d65781462e0b1def77"
+commit = "82679d4eb2eb4340c49ba21fb77507f1d6af5c15"
 subdir = "./lzma/"
 url = "git+https://github.com/stcarrez/ada-util.git"
 
