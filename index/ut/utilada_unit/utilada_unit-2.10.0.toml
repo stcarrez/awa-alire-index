@@ -36,7 +36,7 @@ disabled = true
 
 
 [origin]
-commit = "82679d4eb2eb4340c49ba21fb77507f1d6af5c15"
+commit = "bdcda79259f3d3c108f8015e8b01d837880a8647"
 subdir = "./unit/"
-url = "git+https://github.com/stcarrez/ada-util.git"
+url = "git+https://gitlab.com/stcarrez/ada-util.git"
 
